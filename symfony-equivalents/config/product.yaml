@@ -1,0 +1,9 @@
+# Configuration équivalente à ACF
+app_product:
+  properties:
+    price:
+      type: decimal
+      options:
+        scale: 2
+        label: "Prix (€)"
+        required: true
